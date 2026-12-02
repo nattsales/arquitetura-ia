@@ -17,7 +17,7 @@ Escala: 1 = nunca vi, 3 = já fiz com ajuda, 5 = faço sozinha com segurança
 | Testes / QA | 1 | conhecimento iniciante|
 
 ## Setup
-- Sistema operacional:Windows 11
+- Sistema operacional:Windows 11 Pro
 - RAM: 16bg
 - Horas disponíveis por dia: 1
 

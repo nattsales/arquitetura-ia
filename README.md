@@ -18,7 +18,7 @@ Escala: 1 = nunca vi, 3 = já fiz com ajuda, 5 = faço sozinha com segurança
 
 ## Setup
 - Sistema operacional:Windows 11 Pro
-- RAM: 16bg
+- RAM: 16 GB
 - Horas disponíveis por dia: 1
 
 ## Formação e experiência

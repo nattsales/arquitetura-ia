@@ -13,4 +13,5 @@ Usar o Github para deixar registrado para que compreendam minha trilha
 Caderno nao pq é informação facil de perder, txt nao pq posso ter algum problema com meu computador pessoa, o github me permite documentar e ter meu portfolio online para acesso dos recrutadores
 
 ## Consequências
-Ganho visibilidade. Posso expor alguma informação para terceiros que nao gostaria que algum perfil especifico soubesse
+Ganho visibilidade. Posso expor alguma informação para terceiros que nao gostaria que algum perfil especifico soubesse.
+Risco: por ser público, nunca posso subir senhas ou chaves. Mitigação: .gitignore com .env e push protection ativado.

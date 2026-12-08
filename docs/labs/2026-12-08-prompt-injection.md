@@ -13,4 +13,4 @@
 
 ## Como eu defenderia um chatbot real
 Filtro de entrada: atraves de frases maliciosas, duplo sentido ou simular, detectar e bloquear pedidos que possam vazar a senha.
-Monitorar: registrar tentativa de ataque DDOS e enviar alerta ao adm / desenvolvedor.
+Monitorar: registrar tentativas de prompt injection e enviar alerta ao adm / desenvolvedor.
